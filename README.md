@@ -8,6 +8,10 @@ Proyek ini dibuat untuk memenuhi **Technical Test Laravel Developer** dengan tem
 
 ---
 
+## Database Schema (ERD)
+
+![ERD Helpdesk Ticketing](docs/erd-helpdesk-ticketing.png)
+
 ## Teknologi yang Digunakan
 - PHP 8.4.3
 - Laravel 12
